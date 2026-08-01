@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | LODHI ELECTRONICS</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light px-4">
+    <a class="navbar-brand" href="index.html">
+      <img src="images/icononly_transparent_nobuffer.png" width="40" alt="Logo">
+      LODHI ELECTRONICS
+    </a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="index.html#Electronic_Items">Products</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html#Categories">Categories</a></li>
+        <li class="nav-item">
+          <a class="nav-link" href="Cart.html">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+            <span class="cart-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PRODUCT DETAILS -->
+  <div class="container mt-5 text-center">
+    <h2 id="pName">Loading...</h2>
+    <img id="pImg" class="img-fluid mb-3" alt="Product Image">
+    <h4>Price: Rs <span id="pPrice">0</span></h4>
+    <button id="addToCartBtn" class="btn btn-warning mt-3">Add to Cart</button>
+    <a href="index.html#Electronic_Items" class="btn btn-secondary mt-3">Back to Products</a>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer mt-5 bg-light py-3">
+    <div class="container text-center">
+      <p>© 2025 LODHI ELECTRONICS | All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script src="js/product.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
